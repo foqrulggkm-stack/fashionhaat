@@ -1,0 +1,6 @@
+{
+  "name": "Fashion Haat — Dhaka Women's Fashion Boutique",
+  "description": "Demo single-page e-commerce lookbook for Fashion Haat, a Bangladeshi women's fashion brand on Mirpur Road, Dhaka offering winter jackets, overcoats, fur shawls, knit co-ords, and festive Eid arrivals with nationwide delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
